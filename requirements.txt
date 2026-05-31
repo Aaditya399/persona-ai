@@ -1,0 +1,7 @@
+﻿PySimpleGUI==4.60.5
+openai-whisper==20240314
+sounddevice==0.4.6
+scipy==1.13.0
+gtts==2.4.0
+requests==2.31.0
+python-dotenv==1.0.0

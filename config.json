@@ -1,0 +1,45 @@
+{
+  "app": {
+    "name": "Persona AI",
+    "version": "1.0.0",
+    "title": "Persona AI - Personal Assistant",
+    "theme": "colorful",
+    "window_width": 1200,
+    "window_height": 900
+  },
+  "ai": {
+    "name": "Persona",
+    "personality": "helpful, creative, and empathetic",
+    "model": "mistral"
+  },
+  "voice": {
+    "record_duration": 5,
+    "playback_speed": 1.0,
+    "text_to_speech_enabled": true
+  },
+  "colors": {
+    "primary": "#6366f1",
+    "secondary": "#8b5cf6",
+    "accent": "#ec4899",
+    "background": "#0f172a",
+    "text_primary": "#ffffff",
+    "text_secondary": "#cbd5e1",
+    "success": "#10b981",
+    "error": "#ef4444",
+    "warning": "#f59e0b"
+  },
+  "features": {
+    "memory_enabled": true,
+    "reminders_enabled": false,
+    "wake_word_enabled": false,
+    "auto_start_enabled": false
+  },
+  "database": {
+    "type": "sqlite",
+    "path": "data/databases/persona_ai.db"
+  },
+  "memory": {
+    "max_memories": 100,
+    "auto_save": true
+  }
+}
